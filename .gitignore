@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/isl_dataset/
+data/data_isl_backup.csv
+data/sign_data.csv
